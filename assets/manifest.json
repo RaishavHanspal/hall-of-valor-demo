@@ -1,0 +1,152 @@
+{
+  "bundles": [
+    {
+      "name": "boot",
+      "assets": [
+        {
+          "alias": "atlas:ui",
+          "src": "assets/atlases/ui.json"
+        },
+        {
+          "alias": "bg_loading",
+          "src": "assets/bg/bg_loading.webp"
+        },
+        {
+          "alias": "bg_loading_portrait",
+          "src": "assets/bg/bg_loading_portrait.webp"
+        },
+        {
+          "alias": "loading_parts",
+          "src": "assets/bg/loading_parts.webp"
+        },
+        {
+          "alias": "loading_parts_portrait",
+          "src": "assets/bg/loading_parts_portrait.webp"
+        },
+        {
+          "alias": "studio_lockup",
+          "src": "assets/brand/studio_lockup.webp"
+        },
+        {
+          "alias": "studio_lockup_row",
+          "src": "assets/brand/studio_lockup_row.webp"
+        },
+        {
+          "alias": "game_title",
+          "src": "assets/brand/game_title.webp"
+        },
+        {
+          "alias": "crest",
+          "src": "assets/brand/crest.webp"
+        }
+      ]
+    },
+    {
+      "name": "main",
+      "assets": [
+        {
+          "alias": "atlas:symbols-0",
+          "src": "assets/atlases/symbols-0.json"
+        },
+        {
+          "alias": "atlas:symbols-1",
+          "src": "assets/atlases/symbols-1.json"
+        },
+        {
+          "alias": "atlas:symfx",
+          "src": "assets/atlases/symfx.json"
+        },
+        {
+          "alias": "atlas:characters-0",
+          "src": "assets/atlases/characters-0.json"
+        },
+        {
+          "alias": "atlas:characters-1",
+          "src": "assets/atlases/characters-1.json"
+        },
+        {
+          "alias": "reel_frame",
+          "src": "assets/bg/reel_frame.webp"
+        },
+        {
+          "alias": "reel_frame_portrait",
+          "src": "assets/bg/reel_frame_portrait.webp"
+        },
+        {
+          "alias": "reel_bg",
+          "src": "assets/bg/reel_bg.webp"
+        },
+        {
+          "alias": "bg_main",
+          "src": "assets/bg/bg_main.webp"
+        },
+        {
+          "alias": "bg_main_portrait",
+          "src": "assets/bg/bg_main_portrait.webp"
+        },
+        {
+          "alias": "bg_main_near",
+          "src": "assets/bg/bg_main_near.webp"
+        },
+        {
+          "alias": "bg_main_plants",
+          "src": "assets/bg/bg_main_plants.webp"
+        },
+        {
+          "alias": "bg_main_portrait_near",
+          "src": "assets/bg/bg_main_portrait_near.webp"
+        },
+        {
+          "alias": "bg_main_portrait_plants",
+          "src": "assets/bg/bg_main_portrait_plants.webp"
+        }
+      ]
+    },
+    {
+      "name": "parts",
+      "assets": [
+        {
+          "alias": "atlas:symparts-0",
+          "src": "assets/atlases/symparts-0.json"
+        },
+        {
+          "alias": "atlas:symparts-1",
+          "src": "assets/atlases/symparts-1.json"
+        }
+      ]
+    },
+    {
+      "name": "feature",
+      "assets": [
+        {
+          "alias": "bg_bonus",
+          "src": "assets/bg/bg_bonus.webp"
+        },
+        {
+          "alias": "bg_bonus_portrait",
+          "src": "assets/bg/bg_bonus_portrait.webp"
+        },
+        {
+          "alias": "reel_bg_storm",
+          "src": "assets/bg/reel_bg_storm.webp"
+        },
+        {
+          "alias": "bg_bonus_near",
+          "src": "assets/bg/bg_bonus_near.webp"
+        },
+        {
+          "alias": "bg_bonus_plants",
+          "src": "assets/bg/bg_bonus_plants.webp"
+        },
+        {
+          "alias": "bg_bonus_portrait_near",
+          "src": "assets/bg/bg_bonus_portrait_near.webp"
+        },
+        {
+          "alias": "bg_bonus_portrait_plants",
+          "src": "assets/bg/bg_bonus_portrait_plants.webp"
+        }
+      ]
+    }
+  ]
+}

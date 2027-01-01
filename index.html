@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <title>Halls of Valor</title>
+    <!-- black from the first paint (the stylesheet arrives with the scripts): no navy flash before the studio splash -->
+    <style>html,body{background:#000}#splash{z-index:20;will-change:opacity;background:#050304;place-content:center;justify-items:center;row-gap:min(22px,2.6vmin);transition:opacity .45s;display:grid;position:fixed;inset:0}#status{z-index:30}#splash.out{opacity:0;pointer-events:none}#splash img{max-width:80vw;max-height:70vh;position:relative}#splash b{display:grid;position:relative}#splash b,#splash i{opacity:0;will-change:opacity;transition:opacity 1.1s cubic-bezier(.37,0,.63,1)}#splash.in b,#splash.in i{opacity:1}#splash s,#splash u,#splash i:after{opacity:0;will-change:opacity}#splash.in s,#splash.in u,#splash.in i:after{animation:2.6s cubic-bezier(.37,0,.63,1) .5s infinite alternate splash-breath}@keyframes splash-breath{to{opacity:1}}#splash s{background:radial-gradient(closest-side,#c4682242,#9642121f 50%,#0000);position:absolute;inset:-22%}#splash u{position:absolute;inset:0}#splash u:after{content:"";-webkit-mask:var(--claws) center / 100% 100% no-repeat;-webkit-mask:var(--claws) center / 100% 100% no-repeat;mask:var(--claws) center / 100% 100% no-repeat;background:linear-gradient(115deg,#ff963c4d,#ff541c42);position:absolute;inset:0}#splash i{background:linear-gradient(90deg,#0000,#d6a84a66,#0000);width:min(220px,40vw);height:2px;position:relative}#splash i:after{content:"";background:linear-gradient(90deg,#0000,#f3cf7a,#0000);position:absolute;inset:0}@media (orientation:portrait){#splash img{max-height:50vh}}</style>
+    <!-- self-hosted, subset fonts (src/app/fonts.css): fetched in parallel with the JS, before any text is drawn -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/new-rocker-400-latin-Dx1Qcjw-.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/tcg-ui-600-BkLiAYu4.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/tcg-ui-700-BpqDG8I9.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/grenze-500-latin-Q0_IdWW6.woff2" />
+    <script type="module" crossorigin src="./assets/index-CMcfYJC6.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/CanvasPool-BKClwQdf.js">
+    <link rel="modulepreload" crossorigin href="./assets/Filter-s8q4dxyZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/canvasUtils-B0HNDru7.js">
+    <link rel="modulepreload" crossorigin href="./assets/Cache-fNcOcM1E.js">
+    <link rel="modulepreload" crossorigin href="./assets/GCManagedHash-Cz2cl0E7.js">
+    <link rel="modulepreload" crossorigin href="./assets/RenderTargetSystem-DAG-qshi.js">
+    <link rel="modulepreload" crossorigin href="./assets/getTextureBatchBindGroup-CIH9f4hr.js">
+    <link rel="modulepreload" crossorigin href="./assets/GraphicsContext-BP119UXX.js">
+    <link rel="modulepreload" crossorigin href="./assets/getTexelRangeRects-Caq4QYi0.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-D66ZDl3M.css">
+  </head>
+  <body>
+    <div id="game" aria-hidden="true"></div>
+    <div id="ui"></div>
+    <div id="splash" aria-hidden="true">
+      <b><s></s><img alt="" /><u></u></b><i></i>
+    </div>
+    <script>
+      // the ident image is set here, not in the markup, so it resolves against the page (relative base on Engine)
+      (function () {
+        var s = document.getElementById("splash");
+        var img = s && s.querySelector("img");
+        if (!img) return;
+        img.onload = function () {
+          s.dataset.shown = String(performance.now());
+          s.classList.add("in");
+        };
+        img.src = "assets/brand/studio_lockup.webp";
+        s.style.setProperty("--claws", "url(" + img.src.replace("studio_lockup", "studio_claws") + ")");
+      })();
+    </script>
+    <div id="status" role="status" hidden></div>
+    <div id="fatal" role="alert" hidden>⚠</div>
+  </body>
+</html>

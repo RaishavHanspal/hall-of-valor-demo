@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "sprites": [
+    {
+      "src": [
+        "sfx.webm",
+        "sfx.mp3"
+      ],
+      "map": {
+        "menu_open": [
+          680,
+          680
+        ],
+        "menu_close": [
+          1560,
+          600
+        ],
+        "ways_update": [
+          2360,
+          480
+        ],
+        "win_countup_loop": [
+          13960,
+          3000,
+          true
+        ],
+        "fs_trigger": [
+          22240,
+          3000
+        ],
+        "fs_retrigger": [
+          25440,
+          2000
+        ],
+        "fs_outro": [
+          27640,
+          3000
+        ],
+        "countup_end": [
+          30840,
+          2480
+        ],
+        "big_win": [
+          33520,
+          3000
+        ],
+        "mega_win": [
+          36720,
+          4000
+        ],
+        "epic_win": [
+          40920,
+          5000
+        ],
+        "max_win_reached": [
+          46120,
+          5000
+        ],
+        "countup_rise_loop": [
+          13960,
+          3000,
+          true
+        ]
+      }
+    },
+    {
+      "src": [
+        "foley.mp3"
+      ],
+      "map": {
+        "god_thunder_roar": [
+          0,
+          3200
+        ],
+        "god_thunder_roar~2": [
+          3400,
+          2818
+        ],
+        "god_thunder_roar~3": [
+          6418,
+          2790
+        ],
+        "god_thunder_call": [
+          9407,
+          4100
+        ],
+        "god_thunder_grunt": [
+          13707,
+          1450
+        ],
+        "god_thunder_grunt~2": [
+          15357,
+          1450
+        ],
+        "god_thunder_grunt~3": [
+          17007,
+          1450
+        ],
+        "god_thunder_laugh": [
+          18657,
+          2977
+        ],
+        "god_thunder_laugh~2": [
+          21834,
+          2584
+        ],
+        "god_allfather_laugh": [
+          24618,
+          3102
+        ],
+        "god_allfather_laugh~2": [
+          27920,
+          2769
+        ],
+        "god_allfather_hum": [
+          30889,
+          2050
+        ],
+        "god_allfather_hum~2": [
+          33139,
+          2250
+        ],
+        "bifrost_storm": [
+          35589,
+          2300
+        ],
+        "bifrost_open": [
+          38089,
+          2500
+        ],
+        "bifrost_rise": [
+          40789,
+          4670
+        ],
+        "bifrost_land": [
+          45659,
+          2950
+        ],
+        "scatter_flare": [
+          48809,
+          3730
+        ],
+        "scatter_flare~2": [
+          52739,
+          3730
+        ],
+        "lightning_burst": [
+          56669,
+          3890
+        ],
+        "lightning_burst~2": [
+          60758,
+          3890
+        ],
+        "multiplier_up": [
+          64848,
+          2180
+        ],
+        "multiplier_apply": [
+          67228,
+          1400
+        ],
+        "multiplier_apply~2": [
+          68828,
+          1400
+        ],
+        "coin_burst": [
+          70428,
+          1793
+        ],
+        "spin_start": [
+          72422,
+          1020
+        ],
+        "spin_start~2": [
+          73642,
+          1020
+        ],
+        "reel_stop": [
+          74862,
+          552
+        ],
+        "reel_stop~2": [
+          75614,
+          552
+        ],
+        "reel_stop~3": [
+          76366,
+          552
+        ],
+        "symbol_land": [
+          77118,
+          240
+        ],
+        "symbol_land~2": [
+          77558,
+          240
+        ],
+        "symbol_land~3": [
+          77998,
+          240
+        ],
+        "ui_click": [
+          78438,
+          200
+        ],
+        "ui_click~2": [
+          78838,
+          200
+        ],
+        "coin_tick": [
+          79238,
+          520
+        ],
+        "coin_tick~2": [
+          79958,
+          520
+        ],
+        "coin_tick~3": [
+          80678,
+          520
+        ],
+        "cascade_drop": [
+          81398,
+          960
+        ],
+        "cascade_drop~2": [
+          82558,
+          950
+        ],
+        "way_win": [
+          83708,
+          1710
+        ],
+        "way_win~2": [
+          85618,
+          1710
+        ],
+        "scatter_land": [
+          87528,
+          2220
+        ],
+        "scatter_land~2": [
+          89948,
+          2220
+        ],
+        "hammer_crackle": [
+          92368,
+          3030
+        ],
+        "hammer_crackle~2": [
+          95598,
+          3030
+        ],
+        "hammer_crackle~3": [
+          98828,
+          3030
+        ],
+        "god_swing": [
+          102058,
+          820
+        ],
+        "god_swing~2": [
+          103078,
+          870
+        ],
+        "god_swing~3": [
+          104148,
+          920
+        ],
+        "god_tap_thunder": [
+          105268,
+          860
+        ],
+        "god_tap_thunder~2": [
+          106328,
+          860
+        ],
+        "god_tap_thunder~3": [
+          107388,
+          860
+        ],
+        "god_tap_allfather": [
+          108448,
+          860
+        ],
+        "god_tap_allfather~2": [
+          109508,
+          860
+        ],
+        "spear_chime": [
+          110568,
+          3010
+        ],
+        "spear_chime~2": [
+          113778,
+          3010
+        ],
+        "sym_hammer": [
+          116988,
+          1500
+        ],
+        "sym_hammer~2": [
+          118688,
+          1500
+        ],
+        "sym_helm": [
+          120388,
+          1700
+        ],
+        "sym_helm~2": [
+          122288,
+          1700
+        ],
+        "sym_helm~3": [
+          124188,
+          1700
+        ],
+        "sym_axe": [
+          126088,
+          1302
+        ],
+        "sym_axe~2": [
+          127590,
+          1302
+        ],
+        "sym_axe~3": [
+          129092,
+          1302
+        ],
+        "sym_ship": [
+          130594,
+          1550
+        ],
+        "sym_ship~2": [
+          132344,
+          1550
+        ],
+        "sym_stone": [
+          134094,
+          1300
+        ],
+        "sym_stone~2": [
+          135594,
+          1300
+        ],
+        "sym_crystal": [
+          137094,
+          2890
+        ],
+        "sym_crystal~2": [
+          140184,
+          2890
+        ],
+        "sym_shield": [
+          143274,
+          1051
+        ],
+        "sym_shield~2": [
+          144525,
+          1051
+        ],
+        "sym_shield~3": [
+          145776,
+          1051
+        ],
+        "sym_shield~4": [
+          147027,
+          1051
+        ],
+        "anticipation_loop": [
+          148378,
+          2400,
+          true
+        ],
+        "amb_wind_loop": [
+          151178,
+          9000,
+          true
+        ]
+      }
+    }
+  ],
+  "music": {
+    "music_base": {
+      "src": [
+        "music_base.webm",
+        "music_base.mp3"
+      ]
+    },
+    "music_fs": {
+      "src": [
+        "music_fs.webm",
+        "music_fs.mp3"
+      ]
+    }
+  }
+}
